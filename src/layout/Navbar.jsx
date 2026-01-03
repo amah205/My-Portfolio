@@ -37,9 +37,9 @@ function Navbar() {
       <nav className="container mx-auto px-6 flex items-center justify-between">
         <a
           href="#"
-          className="text-xl font-bold tracking-tight hover:text-[var(--color-primary)]"
+          className="text-xl font-bold tracking-tight text-[var(--color-primary)]"
         >
-          PossiBle<span className="text-[var(--color-primary)]">.</span>
+          Possible<span className="text-[var(--color-primary)]">.</span>
         </a>
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-1">

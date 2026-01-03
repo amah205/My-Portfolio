@@ -8,7 +8,7 @@ const projects = [
     description:
       "A sleek, high-performance pizza ordering application featuring a real-time menu, instant cart management, and order tracking.",
 
-    image: "/public/projects/file_00000000dc6c71f4aad307f24fd54e06.png",
+    image: "/projects/fast-pizza-2.png",
     tags: ["React", "Redux Toolkit", "Tailwind", "REST API"],
     link: "https://dishora-food-menu.vercel.app/",
     github: "https://github.com/amah205/Dishora-food-menu",
@@ -17,7 +17,7 @@ const projects = [
     title: "Crypto Pulse Tracker",
     description:
       "A real-time cryptocurrency monitoring tool that tracks market fluctuations, price trends, and portfolio performance using live market data.",
-    image: "/public/projects/file_000000008714722f8a4cd28ed363a2dc.png",
+    image: "/projects/crypto.png",
     tags: ["React", "Chart.js", "REST API"],
     link: "https://crypto-tracker-kappa-sandy.vercel.app/",
     github: "https://github.com/amah205/CryptoTracker",
@@ -26,7 +26,7 @@ const projects = [
     title: "AI Writing Assistant",
     description:
       "A comprehensive financial analytics platform with real-time data visualization",
-    image: "/public/projects/project4.png",
+    image: "/projects/project4.png",
     tags: ["React", "Javascript", "Tailwind"],
     link: "#",
     github: "#",
@@ -35,7 +35,7 @@ const projects = [
     title: "Dishora Food Discovery",
     description:
       "A premium culinary exploration platform helping users discover and select top-rated dishes with a curated, high-visual interface.",
-    image: "/public/projects/file_000000001e2872439ca0ae175d2cc369.png",
+    image: "/projects/dessert.png",
     tags: ["React", "Javascript", "Tailwind"],
     link: "https://food-desert-xi.vercel.app/",
     github: "https://github.com/amah205/Food-Desert",

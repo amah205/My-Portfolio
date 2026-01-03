@@ -28,7 +28,7 @@ function Hero() {
     >
       <div className="absolute inset-0">
         <img
-          src="/public/file_00000000224c71f492d0d636159cdf91.png"
+          src="/file_Hero-bg.png"
           alt="hero-image"
           className="w-full h-full object-cover opacity-40"
         />
@@ -130,7 +130,7 @@ function Hero() {
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-[var(--color-primary)] via-transparent to-[var(--color-primary)] blur-2xl animate-pulse " />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/public/file_00000000224c71f492d0d636159cdf91.png"
+                  src="/file_Hero-bg.png"
                   alt="Possible"
                   className="w-full aspect-[4/5] object-cover rounded-2xl "
                 />
